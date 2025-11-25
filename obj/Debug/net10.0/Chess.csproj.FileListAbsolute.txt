@@ -1,0 +1,14 @@
+C:\Users\O'Hara\source\repos\Chess\bin\Debug\net10.0\Chess.exe
+C:\Users\O'Hara\source\repos\Chess\bin\Debug\net10.0\Chess.deps.json
+C:\Users\O'Hara\source\repos\Chess\bin\Debug\net10.0\Chess.runtimeconfig.json
+C:\Users\O'Hara\source\repos\Chess\bin\Debug\net10.0\Chess.dll
+C:\Users\O'Hara\source\repos\Chess\bin\Debug\net10.0\Chess.pdb
+C:\Users\O'Hara\source\repos\Chess\obj\Debug\net10.0\Chess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\O'Hara\source\repos\Chess\obj\Debug\net10.0\Chess.AssemblyInfoInputs.cache
+C:\Users\O'Hara\source\repos\Chess\obj\Debug\net10.0\Chess.AssemblyInfo.cs
+C:\Users\O'Hara\source\repos\Chess\obj\Debug\net10.0\Chess.csproj.CoreCompileInputs.cache
+C:\Users\O'Hara\source\repos\Chess\obj\Debug\net10.0\Chess.dll
+C:\Users\O'Hara\source\repos\Chess\obj\Debug\net10.0\refint\Chess.dll
+C:\Users\O'Hara\source\repos\Chess\obj\Debug\net10.0\Chess.pdb
+C:\Users\O'Hara\source\repos\Chess\obj\Debug\net10.0\Chess.genruntimeconfig.cache
+C:\Users\O'Hara\source\repos\Chess\obj\Debug\net10.0\ref\Chess.dll
